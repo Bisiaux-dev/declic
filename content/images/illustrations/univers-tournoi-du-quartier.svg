@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="ut-titre ut-desc">
+  <title id="ut-titre">Le tournoi du quartier</title>
+  <desc id="ut-desc">Un terrain de foot de quartier décoré de fanions, avec un but, un ballon, des chasubles sur un banc et une coupe posée sur une table.</desc>
+  <!-- Ciel, immeubles et terrain -->
+  <rect width="800" height="500" fill="#faf7f2"/>
+  <rect width="800" height="300" fill="#fbe9dc"/>
+  <g fill="#e8d5c4">
+    <rect x="30" y="120" width="110" height="180"/>
+    <rect x="150" y="160" width="90" height="140"/>
+    <rect x="560" y="140" width="100" height="160"/>
+    <rect x="670" y="100" width="110" height="200"/>
+  </g>
+  <g fill="#faf7f2">
+    <rect x="50" y="140" width="22" height="22"/><rect x="96" y="140" width="22" height="22"/>
+    <rect x="50" y="190" width="22" height="22"/><rect x="96" y="190" width="22" height="22"/>
+    <rect x="170" y="180" width="20" height="20"/><rect x="206" y="180" width="20" height="20"/>
+    <rect x="580" y="160" width="22" height="22"/><rect x="620" y="160" width="22" height="22"/>
+    <rect x="690" y="120" width="22" height="22"/><rect x="736" y="120" width="22" height="22"/>
+    <rect x="690" y="170" width="22" height="22"/><rect x="736" y="170" width="22" height="22"/>
+  </g>
+  <rect y="300" width="800" height="200" fill="#6fb38a"/>
+  <path d="M0 300 L800 300" stroke="#faf7f2" stroke-width="4"/>
+  <ellipse cx="400" cy="420" rx="120" ry="40" fill="none" stroke="#faf7f2" stroke-width="4"/>
+  <path d="M400 300 L400 500" stroke="#faf7f2" stroke-width="4"/>
+  <!-- Guirlande de fanions -->
+  <path d="M0 40 Q400 120 800 40" fill="none" stroke="#3b3f58" stroke-width="3"/>
+  <g>
+    <path d="M40 52 l36 10 l-24 30 z" fill="#e2572b"/>
+    <path d="M120 72 l38 8 l-22 32 z" fill="#f2c14e"/>
+    <path d="M204 88 l38 5 l-18 34 z" fill="#6fb38a"/>
+    <path d="M290 96 l38 2 l-16 35 z" fill="#4a8fbf"/>
+    <path d="M378 100 l38 0 l-19 36 z" fill="#e2572b"/>
+    <path d="M466 98 l38 -2 l-22 34 z" fill="#f2c14e"/>
+    <path d="M554 90 l38 -5 l-20 34 z" fill="#6fb38a"/>
+    <path d="M640 76 l38 -8 l-14 34 z" fill="#4a8fbf"/>
+    <path d="M722 58 l36 -10 l-12 34 z" fill="#e2572b"/>
+  </g>
+  <!-- But -->
+  <g fill="none" stroke="#3b3f58" stroke-width="6" stroke-linejoin="round">
+    <path d="M60 380 L60 250 L250 250 L250 380"/>
+  </g>
+  <g stroke="#3b3f58" stroke-width="1.5" opacity="0.5">
+    <path d="M90 250 L90 380 M120 250 L120 380 M150 250 L150 380 M180 250 L180 380 M210 250 L210 380"/>
+    <path d="M60 280 L250 280 M60 310 L250 310 M60 340 L250 340"/>
+  </g>
+  <!-- Ballon -->
+  <circle cx="330" cy="440" r="30" fill="#faf7f2" stroke="#3b3f58" stroke-width="3"/>
+  <path d="M330 426 l12 9 l-5 14 l-14 0 l-5 -14 z" fill="#3b3f58"/>
+  <path d="M330 426 l0 -16 M342 435 l15 -6 M337 449 l9 13 M323 449 l-9 13 M318 435 l-15 -6" stroke="#3b3f58" stroke-width="2"/>
+  <!-- Banc et chasubles -->
+  <rect x="470" y="380" width="150" height="12" rx="4" fill="#b07a4f"/>
+  <rect x="480" y="392" width="10" height="28" fill="#8a5d3b"/>
+  <rect x="600" y="392" width="10" height="28" fill="#8a5d3b"/>
+  <path d="M490 380 l10 -24 l20 0 l10 24 z" fill="#f2c14e"/>
+  <path d="M540 380 l10 -24 l20 0 l10 24 z" fill="#4a8fbf"/>
+  <!-- Table et coupe -->
+  <rect x="640" y="350" width="130" height="14" rx="4" fill="#b07a4f"/>
+  <rect x="650" y="364" width="10" height="60" fill="#8a5d3b"/>
+  <rect x="750" y="364" width="10" height="60" fill="#8a5d3b"/>
+  <path d="M680 290 h50 v10 q0 30 -25 34 q-25 -4 -25 -34 z" fill="#f2c14e" stroke="#3b3f58" stroke-width="3"/>
+  <path d="M680 298 q-18 0 -16 14 q2 12 18 12 M730 298 q18 0 16 14 q-2 12 -18 12" fill="none" stroke="#3b3f58" stroke-width="3"/>
+  <rect x="698" y="334" width="14" height="8" fill="#3b3f58"/>
+  <rect x="688" y="342" width="34" height="8" rx="2" fill="#3b3f58"/>
+</svg>
