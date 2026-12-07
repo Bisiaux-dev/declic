@@ -6,7 +6,7 @@ auteur: "Pierre"
 statut: version du 7 décembre 2026
 ---
 
-Documentation technique de Déclic, le jeu présenté sur [[index|l'accueil]]. Les choix du jeu côté psychologie sont expliqués dans [[presentation|la présentation]]. Cette page décrit le **code actuel** du dépôt `2026-equipe-12` : branche de travail `feat/ux-ui-joueur`, commit `d3c2fbe` du 6 décembre 2026. Ce commit n'est pas encore poussé : la dernière version poussée, `0b7aeaa` (même jour), n'en diffère que par un correctif de l'interface du téléphone et un test de plus. La version qui tourne en production n'a pas été vérifiée.
+Documentation technique de Déclic, le jeu présenté sur [[index|l'accueil]]. Les choix du jeu côté psychologie sont expliqués dans [[presentation|la présentation]]. Cette page décrit le **code actuel** du dépôt `2026-equipe-12` : commit `d3c2fbe` du 6 décembre 2026, sur la branche `main` et déployé en production le 7 décembre 2026 par le déploiement continu (tests, partie simulée, puis vérification que la production répond).
 
 Cible : **Cloudflare Workers + Durable Objects** (JavaScript, modules ES), pages en HTML, CSS et JavaScript sans framework. La seule dépendance de développement est `wrangler` 4.127.0 (Node ≥ 22 pour les tests). Le maître du jeu (MJ) est une IA appelée par `fetch`, sans SDK : DeepSeek (`deepseek-flash`) si sa clé est posée, sinon OpenAI (`gpt-5-nano`), sinon un **MJ de secours** déterministe, sans réseau. En production, le Worker s'appelle `potentiel-cache` et le site est protégé par un mot de passe.
 

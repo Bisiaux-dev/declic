@@ -4,6 +4,18 @@ auteur: "Pierre"
 statut: "prototype"
 ---
 
+Un jeu de rôle en ligne, conçu pour le Centre des Possibles, qui aide des jeunes à repérer leurs compétences avec leurs propres mots.
+
+<div class="acces">
+
+- **[Jouer à Déclic](https://potentiel-cache.planbhunalp.workers.dev)**<br/>Le jeu en ligne. L'accès est protégé par un mot de passe, que Pierre communique séparément.
+- **[[presentation|Présentation du projet]]**<br/>Les choix du jeu et leurs sources en psychologie (Bandura, auto-efficacité), et les questions qui restent ouvertes.
+- **[[documentation|Documentation technique]]**<br/>Architecture, diagrammes UML, décisions de conception, tests et limites connues.
+
+</div>
+
+## En bref
+
 **Déclic** est un jeu de rôle en ligne conçu pour le Centre des Possibles. Il s'adresse à des jeunes en questionnement sur leur orientation ou en décrochage, qui peuvent penser ne rien savoir faire. Face à des situations du quotidien, chacun répond avec ses mots à la question « Et toi, que fais-tu ? ». Un maître du jeu (MJ), qui est une IA, y repère des compétences du référentiel ROME 4.0 (France Travail) et les cite avec les propres mots du jeune, qui garde ou refuse chacune. Le jeune repart avec une fiche qui complète son Rapport des Possibles, à apporter s'il le souhaite à l'entretien avec le psychologue ou le conseiller.
 
 Ce n'est **ni un test, ni une note, ni un verdict** : pas de score sur les compétences, pas de classement, pas de bonne réponse (seul le questionnaire facultatif décrit plus bas donne un score, calculé sans IA et sans seuil). Les compétences sont « repérées », pas validées.
@@ -12,7 +24,7 @@ Le jeu fait relire au jeune des choses qu'il a déjà faites (création du perso
 
 *Né au Hackathon Azuréen #3 (Code4Sud, Nice, 18-20 novembre 2026, équipe 12, sujet 4 « détecteur du potentiel caché »), puis développé jusqu'au 6 décembre 2026. C'est un prototype : la section « Usage prévu et limites », plus bas, résume ce qui reste à régler avant un usage réel.*
 
-> [!tip] Ouvrir le jeu
+> [!tip] Comment ouvrir le jeu
 > **[potentiel-cache.planbhunalp.workers.dev](https://potentiel-cache.planbhunalp.workers.dev)**
 >
 > L'accès est protégé par un mot de passe, que Pierre communique séparément.
@@ -104,15 +116,15 @@ Une page « Raconter sans jouer » (lien en bas de l'accueil du jeu) permet au
 
 Quatre histoires, appelées « univers », sont disponibles. En groupe, l'animateur en choisit une : « Le tournoi du quartier » par défaut, seul univers à 6 épisodes et donc seul possible à 5 ou 6 joueurs ; les trois autres en comptent 4. En solo, le jeu en propose une d'après ce qui plaît au jeune.
 
-| ![Illustration de l'univers « Le tournoi du quartier »](images/illustrations/univers-tournoi-du-quartier.svg) | ![Illustration de l'univers « La scène du quartier »](images/illustrations/univers-scene-du-quartier.svg) |
+| ![Illustration de l'univers « Le tournoi du quartier »](images/illustrations/univers-tournoi-du-quartier.png) | ![Illustration de l'univers « La scène du quartier »](images/illustrations/univers-scene-du-quartier.png) |
 | :---: | :---: |
 | *Le tournoi du quartier* | *La scène du quartier* |
-| ![Illustration de l'univers « Le jeu de la médiathèque »](images/illustrations/univers-jeu-de-la-mediatheque.svg) | ![Illustration de l'univers « Le stand de la fête de quartier »](images/illustrations/univers-stand-de-la-fete.svg) |
+| ![Illustration de l'univers « Le jeu de la médiathèque »](images/illustrations/univers-jeu-de-la-mediatheque.png) | ![Illustration de l'univers « Le stand de la fête de quartier »](images/illustrations/univers-stand-de-la-fete.png) |
 | *Le jeu de la médiathèque* | *Le stand de la fête de quartier* |
 
 Chaque épisode a aussi son illustration, affichée avec la situation (sur l'écran commun en groupe, sur le téléphone en solo). Par exemple :
 
-![[images/illustrations/budget-tournoi.svg|480]]
+![[images/illustrations/budget-tournoi.png|480]]
 *Épisode « Le budget du tournoi »*
 
 ## Usage prévu et limites

@@ -1,3 +1,33 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+// Illustrations du jeu en pixel art : agrandies sans flou
+article img[src*="illustrations/"] {
+  image-rendering: pixelated;
+}
+
+// Accueil : les trois liens principaux en cartes
+.acces > ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  & > li {
+    margin: 0;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 10px;
+    background: var(--highlight);
+    line-height: 1.45;
+    font-size: 0.95rem;
+    & strong {
+      font-size: 1.1rem;
+    }
+  }
+  @media (max-width: 800px) {
+    grid-template-columns: 1fr;
+  }
+}
